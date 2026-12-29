@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-29T16:22:53.048062+00:00",
+  "timestamp": "2026-12-29T22:37:22.636030+00:00",
   "input": "raw_metrics.txt",
   "items_processed": 6,
   "errors": [],
   "metrics": {
-    "disk_usage_percent": 39,
-    "cpu_load_1min": 0.78,
-    "process_count": 196,
+    "disk_usage_percent": 41,
+    "cpu_load_1min": 0.05,
+    "process_count": 168,
     "log_size_kb": 0,
     "docker_available": true,
     "docker_container_count": 0
